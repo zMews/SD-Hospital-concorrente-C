@@ -1,0 +1,10 @@
+environment,mode,unsafe_mode,workers,requested_operations,completed_operations,elapsed_seconds,operations_per_second,cpu_seconds,cpu_percent,memory_mb,race_condition,deadlock,output_file
+native,sequential,False,1,10000,10000,0.02381359999981214,419928.1083111704,0.015625,65.61376692362037,23.33984375,False,False,resultados\temporarios\native_sequential_10000.csv
+native,threads,False,4,10000,10000,0.03306659999998374,302419.9645565289,0.03125,94.50623892391528,23.5390625,False,False,resultados\temporarios\native_threads_10000_4.csv
+native,processes,False,4,10000,10000,0.4391723999997339,22770.10121766773,0.71875,163.6601025019868,122.8984375,False,False,resultados\temporarios\native_processes_10000_4.csv
+native,sequential,False,1,100000,100000,0.2636288000003333,379321.227422321,0.265625,100.757201034054,25.828125,False,False,resultados\temporarios\native_sequential_100000.csv
+native,threads,False,4,100000,100000,0.35640199999943434,280582.0393829404,0.3125,87.68188730716886,25.84765625,False,False,resultados\temporarios\native_threads_100000_4.csv
+native,processes,False,4,100000,100000,0.4912207000006674,203574.48291544744,0.921875,187.6702264376781,125.55078125,False,False,resultados\temporarios\native_processes_100000_4.csv
+native,sequential,False,1,1000000,1000000,2.5368624000002455,394187.71786751354,2.53125,99.77876608521436,26.34375,False,False,resultados\temporarios\native_sequential_1000000.csv
+native,threads,False,4,1000000,1000000,3.2556022999997367,307162.8251399383,3.078125,94.54855711338726,26.34375,False,False,resultados\temporarios\native_threads_1000000_4.csv
+native,processes,False,4,1000000,1000000,1.2246239999994941,816577.1698091929,4.015625,327.90676975150404,125.5234375,False,False,resultados\temporarios\native_processes_1000000_4.csv
