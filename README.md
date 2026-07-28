@@ -144,3 +144,5 @@ docker run --rm -v "${PWD}\resultados:/app/resultados" hospital-concorrente-pyth
 ```powershell
 deactivate
 ```
+
+*Readme.md feito com auxílio de IA*
